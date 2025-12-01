@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/islamic_photo"
+
+
+    >
+
+     <LinearLayout
+         android:id="@+id/imageall"
+         android:layout_width="match_parent"
+         android:layout_height="150dp"
+         android:orientation="horizontal"
+         android:weightSum="2"
+
+
+          >
+
+
+
+
+          <ImageView
+              android:layout_width="fill_parent"
+              android:layout_height="150dp"
+              android:src="@drawable/allah_fu"
+              android:layout_weight="1"
+              android:layout_marginRight="50dp"
+              android:scaleType="fitXY"
+
+
+              />
+
+             <ImageView
+                 android:layout_width="fill_parent"
+                 android:layout_height="150dp"
+                 android:src="@drawable/q"
+                 android:layout_weight="1"
+                 android:layout_marginLeft="50dp"
+                 android:scaleType="fitXY"
+
+                  />
+
+
+
+
+     </LinearLayout>
+
+
+
+     <TextView
+         android:id="@+id/tvcount"
+         android:layout_width="match_parent"
+         android:layout_height="150dp"
+         android:text="0"
+         android:textStyle="bold"
+         android:textSize="80sp"
+         android:textColor="#3B45FF"
+         android:gravity="center"
+         android:layout_marginTop="130dp"
+
+         />
+
+      <TextView
+          android:id="@+id/textview"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_alignBottom="@+id/tvcount"
+          android:text="ডিজিটাল তাজবীহ"
+          android:textStyle="bold"
+          android:textSize="24sp"
+          android:gravity="center"
+          android:textColor="#FF3B42"
+
+
+          />
+
+       <TextView
+           android:id="@+id/textadd"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:text="আল্লাহুম্মা ছল্লিআলা মুহাম্মাদিও \nওয়া আলা আলি মুহাম্মাদিন।\n
+কামা সাল্লাইতা আলা ইব্রাহীমা\n
+ওয়া আলা আলি ইব্রাহীম\n
+ইন্নাকা হামিদুম মাজীদ।\n
+আল্লাহুম্মা বারিক আলা মুহাম্মাদিও\n
+ওয়া আলাআলি মুহাম্মদিন\n
+কামা বারকতা আলা ইব্রাহীমা\n
+ওয়া আলা আলি ইব্রাহীম\n
+ইন্নাকা হামিদুম মাজীদ।"
+           android:layout_below="@+id/textview"
+           android:layout_marginTop="10dp"
+           android:textColor="#E21EE9"
+           android:gravity="center"
+           android:textSize="17sp"
+           android:textStyle="bold"
+
+
+
+           />
+
+
+
+
+
+    <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="20dp"
+            >
+
+
+
+       <Button
+           android:id="@+id/button1"
+           android:layout_width="110dp"
+           android:layout_height="103dp"
+           android:background="@drawable/button_round"
+           android:layout_weight="1"
+           android:layout_marginLeft="10dp"
+           android:layout_marginRight="10dp"
+           android:text="শুরু করুন"
+           android:textSize="18sp"
+           android:textColor="#380474"
+
+            />
+
+
+
+
+        <Button
+         android:id="@+id/button2"
+         android:layout_width="110dp"
+         android:layout_height="103dp"
+         android:background="@drawable/button_round"
+         android:layout_weight="1"
+         android:layout_marginLeft="10dp"
+         android:layout_marginRight="10dp"
+         android:text="শেষ করুন"
+         android:textSize="18sp"
+         android:textColor="#3300FF"
+
+
+
+        />
+
+
+
+
+          <Button
+              android:id="@+id/button3"
+              android:layout_width="110dp"
+              android:layout_height="103dp"
+              android:background="@drawable/button_round"
+              android:layout_weight="1"
+              android:layout_marginLeft="10dp"
+              android:layout_marginRight="10dp"
+              android:text="রির্সেট করুন"
+              android:textSize="15sp"
+              android:textColor="#660000"
+
+
+                />
+
+
+
+
+
+
+
+
+
+        </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</RelativeLayout>
